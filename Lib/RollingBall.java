@@ -18,7 +18,10 @@ public class RollingBall extends JPanel implements ActionListener{
     }
     @Override
     public void actionPerformed(ActionEvent e) {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'actionPerformed'");
+        x-=2;
+        start_angle+=2;
+        if(x < -80) x = getWidth();
+        if(start_angle >= 360) start_angle=0;
+        repaint();
     }
 }
